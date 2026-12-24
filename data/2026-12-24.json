@@ -1,0 +1,381 @@
+{
+  "date": "2026-12-24",
+  "members": [
+    {
+      "id": "286505",
+      "name": "Delsevier",
+      "respect": 2.32,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "310253",
+      "name": "Midnight_Shadow",
+      "respect": 1.93,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "1032659",
+      "name": "TAL32",
+      "respect": 3.17,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "1313583",
+      "name": "Nurgle",
+      "respect": 3.41,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "1750045",
+      "name": "fozze",
+      "respect": 2.86,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "1837277",
+      "name": "-Liam",
+      "respect": 0,
+      "hits": 4,
+      "assists": 1,
+      "losses": 0
+    },
+    {
+      "id": "1977612",
+      "name": "CallMeThor",
+      "respect": 0,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2101277",
+      "name": "Shadowman100",
+      "respect": 3.72,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2197653",
+      "name": "zeph1r",
+      "respect": 13.05,
+      "hits": 2,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2325268",
+      "name": "UltimateMayhem",
+      "respect": 4.14,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2327067",
+      "name": "Goodkid",
+      "respect": 2.47,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2529100",
+      "name": "Musa",
+      "respect": 2.42,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2617076",
+      "name": "Gazoonou",
+      "respect": 2.32,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2715689",
+      "name": "Roulette",
+      "respect": 20.389999999999997,
+      "hits": 6,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2754384",
+      "name": "DeveloperBruce",
+      "respect": 2.95,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2842911",
+      "name": "Hashster",
+      "respect": 2.94,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2867039",
+      "name": "SoupOrNoob",
+      "respect": 2.42,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "2926705",
+      "name": "oBIGRON",
+      "respect": 2.42,
+      "hits": 2,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3226466",
+      "name": "Kosall",
+      "respect": 3.59,
+      "hits": 1,
+      "assists": 0,
+      "losses": 1
+    },
+    {
+      "id": "3253282",
+      "name": "CyberKnife",
+      "respect": 4.35,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3485866",
+      "name": "FrankMoses",
+      "respect": 3.75,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3621520",
+      "name": "CocheBALENCIAGA",
+      "respect": 4.14,
+      "hits": 1,
+      "assists": 0,
+      "losses": 1
+    },
+    {
+      "id": "3625863",
+      "name": "Cimbath",
+      "respect": 3.41,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3687690",
+      "name": "iiZod",
+      "respect": 4.14,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3739255",
+      "name": "--Charlie-",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3799223",
+      "name": "Dwayne",
+      "respect": 4.11,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3851272",
+      "name": "Rylerion",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3910996",
+      "name": "Trixie867",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3922200",
+      "name": "MrRochambo",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3934368",
+      "name": "GuidTheKiller",
+      "respect": 4.32,
+      "hits": 1,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "3998214",
+      "name": "Mister-Doctor",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4037773",
+      "name": "Punx",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4079378",
+      "name": "AVIENNE",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 1
+    },
+    {
+      "id": "4112061",
+      "name": "Zanderz77",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4118763",
+      "name": "Blacktavius",
+      "respect": 22.64,
+      "hits": 9,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4148807",
+      "name": "Tefin420",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4154652",
+      "name": "petpak",
+      "respect": 10.17,
+      "hits": 4,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4190330",
+      "name": "Tharealguru",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4273234",
+      "name": "SugarAudi",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4290646",
+      "name": "unixbbc69",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4470895",
+      "name": "MarcieP",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4474645",
+      "name": "sullyb",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4478330",
+      "name": "frhudusky",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4515488",
+      "name": "Darius_420",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4550369",
+      "name": "Gen2Ab",
+      "respect": 8.23,
+      "hits": 4,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "4595216",
+      "name": "DezGre",
+      "respect": 0,
+      "hits": 0,
+      "assists": 0,
+      "losses": 0
+    },
+    {
+      "id": "",
+      "name": "",
+      "respect": 20.970000000000002,
+      "hits": 7,
+      "assists": 0,
+      "losses": 0
+    }
+  ]
+}
